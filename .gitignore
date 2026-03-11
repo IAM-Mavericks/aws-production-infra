@@ -1,0 +1,33 @@
+# Terraform state — never commit this
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+
+# Terraform working directory
+.terraform/
+.terraform.lock.hcl
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Mac OS
+.DS_Store
+.AppleDouble
+
+# VS Code
+.vscode/
+.qodo/
+
+# Logs
+*.log
